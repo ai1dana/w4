@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Personal Portfolio</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Arial', sans-serif;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh;
+            background-color: #f5f5f5;
+        }
+
+        header {
+            background-color: #00bcd4;
+            color: white;
+            text-align: center;
+            padding: 50px 0;
+        }
+
+        header img {
+            width: 120px;
+            border-radius: 50%;
+            margin-bottom: 20px;
+            border: 5px solid white;
+        }
+
+        header h1 {
+            font-size: 50px;
+            margin: 10px 0;
+            font-family: 'Courier New', Courier, monospace;
+        }
+
+        header p {
+            font-size: 20px;
+            font-style: italic;
+            color: #f5f5f5;
+        }
+
+        .navbar {
+            background-color: #0097a7;
+        }
+
+        .navbar-nav .nav-link {
+            color: white !important;
+        }
+
+        .card {
+            margin-bottom: 30px;
+            border: none;
+            border-radius: 12px;
+            box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0px 10px 20px rgba(0, 0, 0, 0.2);
+        }
+
+        .card-body {
+            background-color: #ffffff;
+            padding: 30px;
+            color: #0097a7;
+        }
+
+        .card-title {
+            font-weight: bold;
+            color: #00796b;
+            margin-bottom: 20px;
+        }
+
+        .card-text {
+            font-size: 16px;
+            color: #00796b;
+        }
+
+        footer {
+            background-color: #00796b;
+            color: white;
+            text-align: center;
+            padding: 20px 0;
+            margin-top: auto;
+        }
+
+
+        .project-container {
+            display: flex;
+            flex-wrap: wrap;
+        }
+
+        .project-card {
+            width: 100%; 
+            margin-bottom: 20px;
+        }
+
+     
+        @media (min-width: 768px) {
+            .project-card {
+                width: 48%;
+                margin-right: 4%;
+            }
+            .project-card:nth-child(2n) {
+                margin-right: 0;
+            }
+        }
+
+        @media (min-width: 1024px) {
+            .project-card {
+                width: 48%;
+                margin-right: 4%;
+            }
+            .project-card:nth-child(2n) {
+                margin-right: 0;
+            }
+            header h1 {
+                font-size: 48px;
+            }
+        }
+
+       
+        @media (max-width: 767px) {
+            .col-md-4 {
+                display: none;
+            }
+        }
+
+        a {
+            color: #0097a7;
+            text-decoration: none;
+        }
+
+        a:hover {
+            text-decoration: underline;
+        }
+
+      
+        .navbar-toggler-icon {
+            background-color: white;
+        }
+
+        .navbar-toggler.active .navbar-toggler-icon {
+            background-color: transparent;
+            position: relative;
+        }
+
+        .navbar-toggler.active .navbar-toggler-icon:before {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 2px;
+            background-color: #fff;
+            transform: rotate(45deg);
+        }
+
+        .navbar-toggler.active .navbar-toggler-icon:after {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 2px;
+            background-color: #fff;
+            transform: rotate(-45deg);
+        }
+
+        .content-container {
+            display: flex;
+            flex-wrap: wrap;
+        }
+
+        .content-container .projects,
+        .content-container .contact-info {
+            margin: 10px;
+        }
+
+        .projects {
+            flex: 3; 
+        }
+
+        .contact-info {
+            flex: 1;
+            min-width: 300px;
+            padding: 20px;
+            background-color: #f9f9f9;
+            border-radius: 10px;
+            box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1);
+        }
+
+        .contact-info h2 {
+            font-size: 1.5rem;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header Section -->
+    <header>
+        <img src="https://avatars.mds.yandex.net/i?id=6c1ea25d74764edc80ae216bf397c21849a0ad5a-10455853-images-thumbs&n=13" alt="ai1_moon">
+        <h1>ai1_moon</h1>
+        <p>I love music, coffee, and cats.</p>
+    </header>
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-light">
+        <a class="navbar-brand" href="#">Logo</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav ms-auto">
+                <li class="nav-item">
+                    <a class="nav-link" href="#">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="#">Projects</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="#">Contact</a>
+                </li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Main Section with Grid System -->
+    <div class="container mt-5">
+        <div class="content-container">
+            <!-- Projects Section -->
+            <div class="projects">
+                <h2>My Projects</h2>
+                
+                <div class="card project-card">
+                    <img src="https://avatars.mds.yandex.net/i?id=ef84850efd84abdd8bb3426115a83693d0d59b99-16282654-images-thumbs&n=13" class="card-img-top" alt="Project Image">
+                    <div class="card-body">
+                        <h5 class="card-title">Project 1: Portfolio Website</h5>
+                        <p class="card-text">A responsive portfolio website built using HTML, CSS, and JavaScript.</p>
+                        <a href="https://10web.io/blog/ecommerce-websites/" class="btn btn-primary">View Project</a>
+                    </div>
+                </div>
+
+                <div class="card project-card">
+                    <img src="https://avatars.mds.yandex.net/i?id=e7948d700191244b4218aa6d331714bb4c555994-16510940-images-thumbs&n=13" class="card-img-top" alt="Project Image">
+                    <div class="card-body">
+                        <h5 class="card-title">Project 2: To-Do App</h5>
+                        <p class="card-text">A simple to-do application with features like task addition, deletion, and editing.</p>
+                        <a href="https://www.figma.com/community/website-templates/ecommerce" class="btn btn-primary">View Project</a>
+                    </div>
+                </div>
+
+                <div class="card project-card">
+                    <img src="https://i.pinimg.com/originals/af/bb/24/afbb24c7fc1670f6d41e5024d91ff4fe.jpg" class="card-img-top" alt="Project Image">
+                    <div class="card-body">
+                        <h5 class="card-title">Project 3: E-Commerce Website</h5>
+                        <p class="card-text">An e-commerce website featuring product listings, a shopping cart, and user authentication.</p>
+                        <a href="https://www.neo.space/blog/ecommerce-website" class="btn btn-primary">View Project</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Right Side: Contact Info -->
+            <div class="contact-info">
+                <h2>Contact Me</h2>
+                <p>Email: <a href="mailto:ai1_moon@icloud.com">ai1_moon@icloud.com</a></p>
+                <p>GitHub: <a href="https://github.com/ai1dana/webass4.git" target="_blank">github.com/ai1_moon</a></p>
+                <p>Instagram: <a href="https://www.instagram.com/ai1_moon/" target="_blank">instagram.com/ai1_moon</a></p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer Section -->
+    <footer>
+        <p>&copy; 2025 ai1_moon. All Rights Reserved.</p>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js"></script>
+    
+    <!-- Custom JavaScript for Hamburger Menu -->
+    <script>
+        document.addEventListener('DOMContentLoaded', function () {
+            const navbarToggler = document.querySelector('.navbar-toggler');
+            const navbarCollapse = document.querySelector('.navbar-collapse');
+
+            navbarToggler.addEventListener('click', function () {
+                navbarToggler.classList.toggle('active');
+                navbarCollapse.classList.toggle('show');
+            });
+        });
+    </script>
+</body>
+</html>
+
+
